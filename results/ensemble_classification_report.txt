@@ -1,0 +1,19 @@
+Ensemble: DeepFace (0.4) + EfficientNetB0 (0.6)
+=======================================================
+Mode: ensemble
+Test accuracy: 59.04%
+Samples per class: 200
+
+              precision    recall  f1-score   support
+
+       angry       0.53      0.48      0.51       200
+     disgust       0.96      0.59      0.73       111
+        fear       0.42      0.44      0.43       200
+       happy       0.70      0.78      0.74       200
+     neutral       0.52      0.68      0.59       200
+         sad       0.47      0.44      0.45       200
+    surprise       0.82      0.72      0.77       200
+
+    accuracy                           0.59      1311
+   macro avg       0.63      0.59      0.60      1311
+weighted avg       0.61      0.59      0.59      1311

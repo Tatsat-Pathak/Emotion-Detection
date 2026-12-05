@@ -1,0 +1,21 @@
+EfficientNetB0 Fine-tuned on FER-2013
+=======================================================
+Phase 1: 15 epochs (frozen base, no mixup)
+Phase 2: 30 epochs (unfrozen last 30 layers, mixup)
+Label smoothing: 0.1 (Phase 2 only)
+Mixup alpha: 0.2 (Phase 2 only)
+Class weights: capped at 5.0
+
+              precision    recall  f1-score   support
+
+       angry       0.51      0.46      0.48       958
+     disgust       0.39      0.59      0.47       111
+        fear       0.50      0.25      0.34      1024
+       happy       0.80      0.79      0.80      1774
+     neutral       0.48      0.67      0.56      1233
+         sad       0.49      0.43      0.46      1247
+    surprise       0.63      0.78      0.70       831
+
+    accuracy                           0.58      7178
+   macro avg       0.54      0.57      0.54      7178
+weighted avg       0.58      0.58      0.57      7178

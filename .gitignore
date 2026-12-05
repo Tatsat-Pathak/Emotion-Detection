@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Secrets
+.env
+
+# Dataset (download FER-2013 from Kaggle)
+Dataset/
+
+# Extra model checkpoints (only models/efficientnet_fer2013.keras is tracked)
+models/*_best.keras
+models/*.h5
+
+# Node tooling used once for diagrams
+node_modules/
+package-lock.json
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*

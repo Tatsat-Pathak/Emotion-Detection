@@ -1,0 +1,15 @@
+DeepFace on FER-2013
+=======================================================
+              precision    recall  f1-score   support
+
+       angry       0.48      0.44      0.46       200
+     disgust       0.94      0.44      0.60       111
+        fear       0.39      0.47      0.43       200
+       happy       0.69      0.76      0.72       200
+     neutral       0.46      0.57      0.51       200
+         sad       0.40      0.41      0.40       200
+    surprise       0.83      0.66      0.73       200
+
+    accuracy                           0.54      1311
+   macro avg       0.60      0.54      0.55      1311
+weighted avg       0.57      0.54      0.55      1311
